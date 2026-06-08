@@ -1,0 +1,114 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background: #000;
+}
+
+.banner{
+    width: 100%;
+    height: 100vh;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Center Image */
+.center-image{
+    position: fixed;
+    width: 180px;
+    height: 250px;
+    top: 45%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 999;
+}
+
+.center-image img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 15px;
+    border: 3px solid white;
+    box-shadow: 0 0 30px rgba(255,255,255,0.3);
+}
+
+/* 3D Slider */
+.banner .Slider{
+    position: absolute;
+    width: 140px;
+    height: 200px;
+    top: 35%;
+    left: 50%;
+    transform-style: preserve-3d;
+    transform: translate(-50%, -50%);
+    animation: autoRun 20s linear infinite;
+}
+
+@keyframes autoRun{
+    from{
+        transform: translate(-50%, -50%) perspective(1000px) rotateX(-10deg) rotateY(0deg);
+    }
+    to{
+        transform: translate(-50%, -50%) perspective(1000px) rotateX(-10deg) rotateY(360deg);
+    }
+}
+
+.banner .Slider .item{
+    position: absolute;
+    inset: 0;
+}
+
+.banner .Slider .item:nth-child(1){
+    transform: rotateY(0deg) translateZ(600px);
+}
+
+.banner .Slider .item:nth-child(2){
+    transform: rotateY(32.73deg) translateZ(600px);
+}
+
+.banner .Slider .item:nth-child(3){
+    transform: rotateY(65.46deg) translateZ(600px);
+}
+
+.banner .Slider .item:nth-child(4){
+    transform: rotateY(98.19deg) translateZ(600px);
+}
+
+.banner .Slider .item:nth-child(5){
+    transform: rotateY(130.92deg) translateZ(600px);
+}
+
+.banner .Slider .item:nth-child(6){
+    transform: rotateY(163.65deg) translateZ(600px);
+}
+
+.banner .Slider .item:nth-child(7){
+    transform: rotateY(196.38deg) translateZ(600px);
+}
+
+.banner .Slider .item:nth-child(8){
+    transform: rotateY(229.11deg) translateZ(600px);
+}
+
+.banner .Slider .item:nth-child(9){
+    transform: rotateY(261.84deg) translateZ(600px);
+}
+
+.banner .Slider .item:nth-child(10){
+    transform: rotateY(294.57deg) translateZ(600px);
+}
+
+.banner .Slider .item:nth-child(11){
+    transform: rotateY(327.30deg) translateZ(600px);
+}
+
+.banner .Slider .item img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+    border: 2px solid rgba(255,255,255,0.2);
+}
